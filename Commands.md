@@ -1,4 +1,4 @@
-Commands
+# Commands
 
 - [clean](https://github.com/secman-team/secman/wiki/clean)
 - [edit](https://github.com/secman-team/secman/wiki/edit)
