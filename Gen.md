@@ -1,5 +1,4 @@
-# Prints a randomly generated password. The length of this password defaults to (24). If a password length is specified as greater than 2048 then generate
-will fail.
+# Prints a randomly generated password. The length of this password defaults to (24). If a password length is specified as greater than 2048 then generate will fail.
 
 Usage:
   `secman gen [flags]`
