@@ -11,3 +11,10 @@ Examples:
 
 Flags:
   -h, --help   help for edit
+
+```code
+secman edit dev/dev.to
+Enter new password for dev/dev.to:
+```
+
+If you want to securely update a password for an already existing site, the edit command is helpful.
