@@ -1,5 +1,4 @@
-# Prints a randomly generated password. The length of this password defaults
-to (24). If a password length is specified as greater than 2048 then generate
+# Prints a randomly generated password. The length of this password defaults to (24). If a password length is specified as greater than 2048 then generate
 will fail.
 
 Usage:
