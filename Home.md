@@ -19,13 +19,13 @@
 
 ### Apt
 
-download **secman_v5.3.0_x64.deb**, then
-`sudo apt install ./secman_v5.3.0_x64.deb`
+download **secman_latest_version_x64.deb**, then
+`sudo apt install ./secman_latest_version_x64.deb`
 
 ### Rpm
 
-download **secman_v5.3.0_x64.rpm**, then
-`sudo rpm -ivh install ./secman_v5.3.0_x64.rpm --nodeps`
+download **secman_latest_version_x64.rpm**, then
+`sudo rpm -ivh install ./secman_latest_version_x64.rpm --nodeps`
 
 ## MacOS
 
