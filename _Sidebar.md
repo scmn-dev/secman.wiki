@@ -1,6 +1,6 @@
 - [Home](https://github.com/secman-team/secman/wiki)
 - [Commands](https://github.com/secman-team/secman/wiki/Commands)
-   - [clean]()
+   - [clean](https://github.com/secman-team/secman/wiki/clean)
    - [edit]()
    - [fetch]()
    - [find]()
