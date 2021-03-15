@@ -12,3 +12,4 @@
    - [show](https://github.com/secman-team/secman/wiki/show)
    - [upg](https://github.com/secman-team/secman/wiki/upg)
    - [ver](https://github.com/secman-team/secman/wiki/ver)
+- [Secman-sync](https://github.com/secman-team/secman/wiki/secman-sync)
