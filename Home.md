@@ -2,6 +2,8 @@
 
 * If you don't have secman installed, see this 👇
 
+## What's secman 🤨
+
 ## Linux/WSL
 
 - [**Curl**](#curl)
