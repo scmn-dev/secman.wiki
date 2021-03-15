@@ -1,0 +1,2 @@
+- [Home](https://github.com/secman-team/secman/wiki)
+- [Commands](https://github.com/secman-team/secman/wiki/Commands)
