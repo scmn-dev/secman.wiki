@@ -9,4 +9,6 @@
    - [insert](https://github.com/secman-team/secman/wiki/insert)
    - [remove](https://github.com/secman-team/secman/wiki/remvoe)
    - [rename](https://github.com/secman-team/secman/wiki/rename)
+   - [show](https://github.com/secman-team/secman/wiki/show)
+   - [upg](https://github.com/secman-team/secman/wiki/upg)
    - [ver](https://github.com/secman-team/secman/wiki/ver)
