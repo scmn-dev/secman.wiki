@@ -2,61 +2,29 @@
 
 * If you don't have secman installed, see this 👇
 
-## Linux/WSL
+### Using Shell (macOS and Linux)
 
-- [**Curl**](#curl)
-- [**Brew**](#homebrew)
-- [**Apt**](#apt)
-- [**Rpm**](#rpm)
-
-### Curl
-
-`curl -fsSL https://raw.githubusercontent.com/abdfnx/secman/HEAD/tools/install_linux.sh | bash`
-
-### Homebrew
-
-`brew tap secman-team/smx && brew install secman`
-
-### Apt
-
-download **secman_latest_version_x64.deb**, then
-`sudo apt install ./secman_latest_version_x64.deb`
-
-### Rpm
-
-download **secman_latest_version_x64.rpm**, then
-`sudo rpm -ivh install ./secman_latest_version_x64.rpm --nodeps`
-
-## MacOS
-
-- [**Curl**](#curl-1)
-- [**Brew**](#homebrew-1)
-
-### Curl
-
-`curl -fsSL https://raw.githubusercontent.com/abdfnx/secman/HEAD/tools/install_osx.sh | bash`
-
-### Homebrew
-
-`brew tap secman-team/smx && brew install secman`
-
-## Windows
-
-- by [**Invoke-Expression**](#invoke-expression)
-- by [**Scoop**](#scoop)
-- by [**MSI Installer**](#msi-installer)
-
-### Invoke-Expression
-
-Make sure [PowerShell 5](https://aka.ms/wmf5download) (or later, include [PowerShell Core](https://docs.microsoft.com/en-us/powershell/scripting/install/installing-powershell-core-on-windows?view=powershell-6)) and [.NET Framework 4.5](https://www.microsoft.com/net/download) (or later) are installed.
-
-```pwsh
-iwr -useb https://raw.githubusercontent.com/secman-team/install/HEAD/win/install.ps1 | iex
+```sh
+curl -fsSL https://secman-team.github.io/install/install.sh | bash
 ```
 
-### Scoop
+### Using PowerShell (Windows)
+
+```sh
+iwr -useb https://secman-team.github.io/install/install.ps1 | iex
+```
+
+### Using [Homebrew](https://brew.sh) (macOS and Linux)
+
+```sh
+brew tap secman-team/smx
+brew install secman
+```
+
+### Using [Scoop](https://scoop.sh) (Windows)
 
 ```pwsh
+scoop bucket add secman https://github.com/secman-team/secman
 scoop install secman
 ```
 
